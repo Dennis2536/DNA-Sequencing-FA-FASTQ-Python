@@ -1,4 +1,5 @@
 # returns reverse complement of DNA
+import utils.session
 def reverseComplement(s):
     complement = {'A': 'T', 'C': 'G', 'G': 'C', 'T': 'A', 'N': 'N'}
     t = ''
